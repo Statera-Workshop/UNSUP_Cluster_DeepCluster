@@ -1,0 +1,16 @@
+{
+ "name": "unsup_deepcluster",
+ "group": "UNSUP",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "NMI not above random-init",
+ "metric": "NMI",
+ "value": 0.3651,
+ "chance": 0.3405,
+ "first10_loss": 2.21115,
+ "last10_loss": 0.95514,
+ "gpu_h": 0.009,
+ "gpu": "1",
+ "date": "2026-12-14 15:41",
+ "notes": "NMI per epoch [0.38, 0.378, 0.371, 0.372, 0.363, 0.376, 0.358, 0.368, 0.373, 0.365]"
+}
